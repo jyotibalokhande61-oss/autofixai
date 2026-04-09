@@ -1,0 +1,9 @@
+name: autofix-ai
+version: 1.0
+description: Self-healing AI agent for Git repositories
+
+model:
+  preferred: openai:gpt-4o-mini
+
+entry: SOUL.md
+rules: RULES.md
